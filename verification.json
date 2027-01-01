@@ -1,0 +1,51 @@
+{
+  "seed": 138906,
+  "checks": {
+    "endpoint_vs_prior_scan": 297910,
+    "unit_capacity_blocker_identities": 3080,
+    "bounded_mix_vs_prior_activation_DP": 500,
+    "possible_bounded": 151,
+    "exhaustive_bounded": 180,
+    "exhaustive_flows_bounded": 8528,
+    "possible_rectangle": 61,
+    "exhaustive_rectangle": 180,
+    "exhaustive_flows_rectangle": 6369,
+    "possible_dominance": 42,
+    "exhaustive_dominance": 180,
+    "exhaustive_flows_dominance": 12630,
+    "both_caps_vs_general_crossing_flow": 240,
+    "positive_finite": 48,
+    "infinite": 154,
+    "baseline_failure": 38,
+    "mixed_finite_witnesses_replayed": 148,
+    "full_344520_count_cut_scans": 9,
+    "two_sided_finite_witnesses_replayed": 15,
+    "composition_scenarios": 324,
+    "concentration_scenarios": 240,
+    "directory_rows_reclassified": 193
+  },
+  "screens": {
+    "base": [
+      29,
+      28,
+      8,
+      10,
+      3
+    ],
+    "no_lecturers": [
+      25,
+      22,
+      7,
+      6,
+      3
+    ],
+    "no_title": [
+      23,
+      23,
+      5,
+      7,
+      1
+    ]
+  },
+  "all_assertions_passed": true
+}
